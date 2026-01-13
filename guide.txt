@@ -1,0 +1,23 @@
+LangChain  have different classes and frameworks for its different kinff of work and functionalities
+for the RAG model we have the framework called LangChain
+
+
+Doc loader               Text splitter               embedding function              Vectorstore
+
+
+Embedding:vectorize forms of chunks of data
+
+
+neo4js
+supabase
+postgresql
+chromadb
+
+
+Retriver=db.as_retriver()
+
+
+Discuss the architecture of langchain and its various components
+discuss important functions associtaed with various components
+make basic scrapy tools using scrapyethissite.com
+
